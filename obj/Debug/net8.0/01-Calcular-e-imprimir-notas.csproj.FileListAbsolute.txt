@@ -1,0 +1,14 @@
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\bin\Debug\net8.0\01-Calcular-e-imprimir-notas.exe
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\bin\Debug\net8.0\01-Calcular-e-imprimir-notas.deps.json
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\bin\Debug\net8.0\01-Calcular-e-imprimir-notas.runtimeconfig.json
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\bin\Debug\net8.0\01-Calcular-e-imprimir-notas.dll
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\bin\Debug\net8.0\01-Calcular-e-imprimir-notas.pdb
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\obj\Debug\net8.0\01-Calcular-e-imprimir-notas.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\obj\Debug\net8.0\01-Calcular-e-imprimir-notas.AssemblyInfoInputs.cache
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\obj\Debug\net8.0\01-Calcular-e-imprimir-notas.AssemblyInfo.cs
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\obj\Debug\net8.0\01-Calcular-e-imprimir-notas.csproj.CoreCompileInputs.cache
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\obj\Debug\net8.0\01-Calcular-e-imprimir-notas.dll
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\obj\Debug\net8.0\refint\01-Calcular-e-imprimir-notas.dll
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\obj\Debug\net8.0\01-Calcular-e-imprimir-notas.pdb
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\obj\Debug\net8.0\01-Calcular-e-imprimir-notas.genruntimeconfig.cache
+E:\C#\CsharpProjects\01-Calcular-e-imprimir-notas\obj\Debug\net8.0\ref\01-Calcular-e-imprimir-notas.dll
